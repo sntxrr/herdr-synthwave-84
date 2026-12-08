@@ -3,6 +3,11 @@
 Neon pink and cyan over a purple dusk: a port of Robb Owen's
 [SynthWave '84](https://github.com/robb0wen/synthwave-vscode) VS Code theme.
 
+![herdr's terminal UI running SynthWave '84](screenshots/herdr.png)
+
+<sub>The terminal UI with demo workspaces, rendered with
+[VHS](https://github.com/charmbracelet/vhs) using the Ghostty palette.</sub>
+
 There are two flavours, one for each herdr:
 
 - [`synthwave-84.toml`](synthwave-84.toml) for the terminal UI (`herdr`), as `[theme.custom]` tokens
