@@ -1,0 +1,40 @@
+# SynthWave '84 -- a herdr theme. Neon pink and cyan over a purple dusk.
+# Palette from Robb Owen's SynthWave '84 VS Code theme
+# (https://github.com/robb0wen/synthwave-vscode). Unofficial port.
+#
+# Paste this over the [theme] section of ~/.config/herdr/config.toml
+# (or run install.sh), then: herdr server reload-config
+#
+# The base is catppuccin because herdr's token names (mauve, peach,
+# subtext0, ...) are catppuccin's. Every token is overridden below, so the
+# base only supplies anything not listed here.
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[theme.custom]
+# surfaces: the editor's #262335 dusk, the darker #241b2f sidebar
+panel_bg      = "#262335"   # editor.background
+sidebar_bg    = "#241b2f"   # sideBar.background
+surface_dim   = "#171520"   # activityBar.background
+surface0      = "#2a2139"   # widget background
+surface1      = "#34294f"   # list hover / input
+active_row_bg = "#3a2540"   # focused Space / Agent row: pink/10 over sidebar
+selection_bg  = "#413e4e"   # Navigate-mode cursor row: white/12.5 (= editor selection)
+overlay0      = "#6a6fa8"   # borders, separators, dim glyphs (#495495 lifted to stay legible)
+overlay1      = "#848bbd"   # the comment purple
+
+# text
+text          = "#e3e2e5"   # white/87 over the editor
+subtext0      = "#b6b1b1"   # punctuation gray
+
+# the neon
+accent        = "#ff7edb"   # the pink glow -- highlights, focus
+green         = "#72f1b8"   # done / ahead
+teal          = "#36f9f6"   # cyan glow
+blue          = "#2ee2fa"
+mauve         = "#b893ce"   # lilac, the theme's purple
+peach         = "#f97e72"   # sunset orange
+yellow        = "#fede5d"   # working agents
+red           = "#fe4450"   # needs attention / behind

@@ -1,0 +1,69 @@
+name: lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: shellcheck install.sh
+        run: shellcheck -S style install.sh
+
+      - name: theme file parses and carries every token
+        run: |
+          python3 - <<'PY'
+          import re, tomllib
+          with open("synthwave-84.toml", "rb") as f:
+              cfg = tomllib.load(f)
+          want = {
+              "accent", "panel_bg", "sidebar_bg", "active_row_bg", "selection_bg",
+              "surface0", "surface1", "surface_dim", "overlay0", "overlay1",
+              "text", "subtext0", "mauve", "green", "yellow", "red", "blue",
+              "teal", "peach",
+          }
+          got = set(cfg["theme"]["custom"])
+          assert got == want, f"missing={want-got} extra={got-want}"
+          bad = [k for k, v in cfg["theme"]["custom"].items()
+                 if not re.fullmatch(r"#[0-9a-f]{6}", v)]
+          assert not bad, f"non-hex values: {bad}"
+          print(f"ok: {len(got)} tokens, all #rrggbb")
+          PY
+
+      - name: desktop theme is well-formed
+        run: |
+          python3 - <<'PY'
+          import json, re
+          d = json.load(open("desktop/synthwave-84.json"))
+          hexv = lambda v: re.fullmatch(r"#[0-9a-f]{6}", v)
+          for k in ("background", "foreground", "selection", "cursor"):
+              assert hexv(d[k]), f"{k}: {d[k]!r}"
+          assert len(d["ansi"]) == 16 and all(map(hexv, d["ansi"])), "ansi must be 16 #rrggbb"
+          bad = {k: v for k, v in d.get("colors", {}).items() if not hexv(v)}
+          assert not bad, f"non-hex colors: {bad}"
+          print(f"ok: 16 ansi, {len(d['colors'])} panel colors")
+          PY
+
+      - name: install.sh replaces a previous theme and keeps everything else
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp)"
+          printf 'onboarding = false\n\n# Other -- a herdr theme. Some header.\n# more header\n\n[theme]\nname = "dracula"\n\n[theme.custom]\naccent = "#ff0000"\n\n[ui]\nsidebar_width = 30\n' > "$tmp"
+          ./install.sh --config "$tmp"
+          ./install.sh --config "$tmp"   # twice: must not duplicate the header
+          python3 - "$tmp" <<'PY'
+          import sys, tomllib
+          raw = open(sys.argv[1]).read()
+          cfg = tomllib.loads(raw)
+          assert cfg["theme"]["name"] == "catppuccin"
+          assert cfg["theme"]["custom"]["accent"] == "#ff7edb"
+          assert cfg["ui"]["sidebar_width"] == 30, "unrelated table was lost"
+          assert cfg["onboarding"] is False
+          assert "# Other -- a herdr theme" not in raw, "previous theme header left behind"
+          assert raw.count("# SynthWave '84 -- a herdr theme") == 1, "header duplicated on reinstall"
+          print("ok: old theme and its header replaced, other tables intact, reinstall idempotent")
+          PY

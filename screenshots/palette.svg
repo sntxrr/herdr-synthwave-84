@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="952" height="424" viewBox="0 0 952 424" font-family="ui-monospace,Menlo,monospace">
+<rect width="952" height="424" fill="#262335"/>
+<text x="24" y="38" fill="#ff7edb" font-size="20" font-weight="700">SynthWave '84</text>
+<text x="210" y="38" fill="#b6b1b1" font-size="13">the herdr [theme.custom] tokens</text>
+<text x="24" y="80" fill="#848bbd" font-size="12">surfaces</text>
+<rect x="136" y="60" width="92" height="56" rx="6" fill="#262335" stroke="#495495" stroke-width="1"/>
+<text x="136" y="134" fill="#e3e2e5" font-size="11">panel_bg</text>
+<text x="136" y="149" fill="#b6b1b1" font-size="11">#262335</text>
+<rect x="238" y="60" width="92" height="56" rx="6" fill="#241b2f" stroke="#495495" stroke-width="1"/>
+<text x="238" y="134" fill="#e3e2e5" font-size="11">sidebar_bg</text>
+<text x="238" y="149" fill="#b6b1b1" font-size="11">#241b2f</text>
+<rect x="340" y="60" width="92" height="56" rx="6" fill="#171520" stroke="#495495" stroke-width="1"/>
+<text x="340" y="134" fill="#e3e2e5" font-size="11">surface_dim</text>
+<text x="340" y="149" fill="#b6b1b1" font-size="11">#171520</text>
+<rect x="442" y="60" width="92" height="56" rx="6" fill="#2a2139" stroke="#495495" stroke-width="1"/>
+<text x="442" y="134" fill="#e3e2e5" font-size="11">surface0</text>
+<text x="442" y="149" fill="#b6b1b1" font-size="11">#2a2139</text>
+<rect x="544" y="60" width="92" height="56" rx="6" fill="#34294f" stroke="#495495" stroke-width="1"/>
+<text x="544" y="134" fill="#e3e2e5" font-size="11">surface1</text>
+<text x="544" y="149" fill="#b6b1b1" font-size="11">#34294f</text>
+<rect x="646" y="60" width="92" height="56" rx="6" fill="#3a2540" stroke="#495495" stroke-width="1"/>
+<text x="646" y="134" fill="#e3e2e5" font-size="11">active_row_bg</text>
+<text x="646" y="149" fill="#b6b1b1" font-size="11">#3a2540</text>
+<rect x="748" y="60" width="92" height="56" rx="6" fill="#413e4e" stroke="#495495" stroke-width="1"/>
+<text x="748" y="134" fill="#e3e2e5" font-size="11">selection_bg</text>
+<text x="748" y="149" fill="#b6b1b1" font-size="11">#413e4e</text>
+<text x="24" y="198" fill="#848bbd" font-size="12">text</text>
+<rect x="136" y="178" width="92" height="56" rx="6" fill="#6a6fa8" stroke="#495495" stroke-width="1"/>
+<text x="136" y="252" fill="#e3e2e5" font-size="11">overlay0</text>
+<text x="136" y="267" fill="#b6b1b1" font-size="11">#6a6fa8</text>
+<rect x="238" y="178" width="92" height="56" rx="6" fill="#848bbd" stroke="#495495" stroke-width="1"/>
+<text x="238" y="252" fill="#e3e2e5" font-size="11">overlay1</text>
+<text x="238" y="267" fill="#b6b1b1" font-size="11">#848bbd</text>
+<rect x="340" y="178" width="92" height="56" rx="6" fill="#b6b1b1" stroke="#495495" stroke-width="1"/>
+<text x="340" y="252" fill="#e3e2e5" font-size="11">subtext0</text>
+<text x="340" y="267" fill="#b6b1b1" font-size="11">#b6b1b1</text>
+<rect x="442" y="178" width="92" height="56" rx="6" fill="#e3e2e5" stroke="#495495" stroke-width="1"/>
+<text x="442" y="252" fill="#e3e2e5" font-size="11">text</text>
+<text x="442" y="267" fill="#b6b1b1" font-size="11">#e3e2e5</text>
+<text x="24" y="316" fill="#848bbd" font-size="12">neon</text>
+<rect x="136" y="296" width="92" height="56" rx="6" fill="#ff7edb" stroke="#495495" stroke-width="1"/>
+<text x="136" y="370" fill="#e3e2e5" font-size="11">accent</text>
+<text x="136" y="385" fill="#b6b1b1" font-size="11">#ff7edb</text>
+<rect x="238" y="296" width="92" height="56" rx="6" fill="#b893ce" stroke="#495495" stroke-width="1"/>
+<text x="238" y="370" fill="#e3e2e5" font-size="11">mauve</text>
+<text x="238" y="385" fill="#b6b1b1" font-size="11">#b893ce</text>
+<rect x="340" y="296" width="92" height="56" rx="6" fill="#36f9f6" stroke="#495495" stroke-width="1"/>
+<text x="340" y="370" fill="#e3e2e5" font-size="11">teal</text>
+<text x="340" y="385" fill="#b6b1b1" font-size="11">#36f9f6</text>
+<rect x="442" y="296" width="92" height="56" rx="6" fill="#2ee2fa" stroke="#495495" stroke-width="1"/>
+<text x="442" y="370" fill="#e3e2e5" font-size="11">blue</text>
+<text x="442" y="385" fill="#b6b1b1" font-size="11">#2ee2fa</text>
+<rect x="544" y="296" width="92" height="56" rx="6" fill="#72f1b8" stroke="#495495" stroke-width="1"/>
+<text x="544" y="370" fill="#e3e2e5" font-size="11">green</text>
+<text x="544" y="385" fill="#b6b1b1" font-size="11">#72f1b8</text>
+<rect x="646" y="296" width="92" height="56" rx="6" fill="#fede5d" stroke="#495495" stroke-width="1"/>
+<text x="646" y="370" fill="#e3e2e5" font-size="11">yellow</text>
+<text x="646" y="385" fill="#b6b1b1" font-size="11">#fede5d</text>
+<rect x="748" y="296" width="92" height="56" rx="6" fill="#f97e72" stroke="#495495" stroke-width="1"/>
+<text x="748" y="370" fill="#e3e2e5" font-size="11">peach</text>
+<text x="748" y="385" fill="#b6b1b1" font-size="11">#f97e72</text>
+<rect x="850" y="296" width="92" height="56" rx="6" fill="#fe4450" stroke="#495495" stroke-width="1"/>
+<text x="850" y="370" fill="#e3e2e5" font-size="11">red</text>
+<text x="850" y="385" fill="#b6b1b1" font-size="11">#fe4450</text>
+</svg>
